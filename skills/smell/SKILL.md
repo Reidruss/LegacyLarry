@@ -36,4 +36,4 @@ Once the evidence points to a smell, open its linked skill below. If several des
 | [Refused Bequest](../refactor-refused-bequest/SKILL.md) | A subclass inherits members it has little use for. The stronger clue is a broken promise to callers, such as an override that throws for an operation the base type promises to support. Unused inherited implementation alone is weak evidence. |
 | [Comments](../refactor-comments/SKILL.md) | A comment may be doing explanatory work the code could do. Look for one that translates a cryptic condition into a business rule, then try that phrase as the predicate's name. Preserve comments that record a rationale, constraint, or uncertainty the code cannot express. |
 
-Follow [Sequence evaluation](../sequence-evaluation/SKILL.md) when the proposed change affects how or when a sequence is consumed. Follow [Async flow](../async-flow/SKILL.md) when it affects task completion, cancellation, exceptions, or resource lifetime across an await.
+When a change affects sequence consumption or crosses an await, apply the enumeration and async checks in [Larry's C# judgment](../../AGENTS.md#c-judgment).

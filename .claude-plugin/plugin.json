@@ -1,0 +1,45 @@
+{
+  "name": "legacy-larry",
+  "version": "0.1.0",
+  "description": "Review and refactor C# with Legacy Larry.",
+  "author": { 
+    "name": "Reid Russell" 
+  },
+  "repository": "https://github.com/Reidruss/LegacyLarry",
+  "license": "MIT",
+  "keywords": [
+    "c#", 
+    "refactoring", 
+    "code review", 
+    "dotnet",
+    ".NET"
+  ],
+  "skills": [
+    "./skills/larry",
+    "./skills/refactor-alternative-classes-with-different-interfaces",
+    "./skills/refactor-comments",
+    "./skills/refactor-data-class",
+    "./skills/refactor-data-clumps",
+    "./skills/refactor-divergent-change",
+    "./skills/refactor-duplicated-code",
+    "./skills/refactor-feature-envy",
+    "./skills/refactor-global-data",
+    "./skills/refactor-insider-trading",
+    "./skills/refactor-large-class",
+    "./skills/refactor-lazy-element",
+    "./skills/refactor-long-function",
+    "./skills/refactor-long-parameter-list",
+    "./skills/refactor-loops",
+    "./skills/refactor-message-chains",
+    "./skills/refactor-middle-man",
+    "./skills/refactor-mutable-data",
+    "./skills/refactor-mysterious-name",
+    "./skills/refactor-primitive-obsession",
+    "./skills/refactor-refused-bequest",
+    "./skills/refactor-repeated-switches",
+    "./skills/refactor-shotgun-surgery",
+    "./skills/refactor-speculative-generality",
+    "./skills/refactor-temporary-field",
+    "./skills/smell"
+  ]
+}

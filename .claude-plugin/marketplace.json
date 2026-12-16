@@ -1,0 +1,13 @@
+{
+  "name": "legacy-larry-plugins",
+  "owner": { 
+    "name": "Reid Russell" 
+  },
+  "plugins": [
+    {
+      "name": "legacy-larry",
+      "source": "./",
+      "description": "Review and refactor C# with Legacy Larry."
+    }
+  ]
+}

@@ -4,9 +4,37 @@
 
 Legacy Larry reviews and refactors C# in the spirit of Martin Fowler’s *Refactoring*. He picks one change worth making, tells you exactly why, and cares deeply about whether the code still does what its callers expect.
 
+## Install the plugin
+
+Install Larry once, then open the C# project you want him to work on.
+
+### Claude Code
+
+Run these commands in your terminal.
+
+```sh
+claude plugin marketplace add Reidruss/LegacyLarry
+claude plugin install legacy-larry@legacy-larry-plugins
+```
+
+Start a new Claude Code session and try `/legacy-larry:larry Review OrderService.cs`. To delegate a review, ask Claude to use the `legacy-larry:larry` subagent. [Claude Code marketplace guide](https://code.claude.com/docs/en/plugin-marketplaces)
+
+### Codex CLI
+
+```sh
+codex plugin marketplace add Reidruss/LegacyLarry
+codex plugin add legacy-larry@legacy-larry-plugins
+```
+
+Start a new Codex session in your project and ask, “Use Legacy Larry to review OrderService.cs.” You can also find the plugin in `/plugins`. [Codex plugin guide](https://developers.openai.com/codex/plugins)
+
+### Test a local checkout
+
+Before publishing, use the same commands with the absolute path to your checkout in place of `Reidruss/LegacyLarry`. For a quick Claude Code trial, run `claude --plugin-dir /absolute/path/to/LegacyLarry` from your C# project.
+
 ## Take Larry for a spin
 
-Start Codex in this repository so it picks up [Larry’s instructions](AGENTS.md). Larry starts each C# review or refactor with [the smell test](skills/smell/SKILL.md). When he finds a smell worth addressing, he follows its link to compare refactorings and pick one change. The sequence and async skills cover execution details when the proposed change touches them. To use the same workflow with another coding assistant, supply the instructions and keep the adjacent `skills/` directory accessible.
+Larry starts each C# review or refactor with [the smell test](skills/smell/SKILL.md). When he finds a smell worth addressing, he follows its link to compare refactorings and pick one change. You can also start Codex in this repository to use [Larry’s instructions](AGENTS.md) directly.
 
 For a quick review, paste this request:
 
